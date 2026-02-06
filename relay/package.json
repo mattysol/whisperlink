@@ -1,0 +1,19 @@
+{
+  "name": "whisperlink-relay",
+  "version": "0.1.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently -k \"node wl-proxy.js\" \"node server.js\"",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bs58": "^6.0.0",
+    "http-proxy": "^1.18.1",
+    "socket.io": "^4.8.3",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
